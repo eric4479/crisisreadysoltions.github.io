@@ -1,0 +1,29 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/eric4479/crisisreadysolutions-1.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+	vscode-merge-base = origin/main
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#1"
+	github-pr-owner-number = "crisisreadysolutions#crisisreadysolutions#2"
+[remote "upstream"]
+	url = https://github.com/crisisreadysolutions/crisisreadysolutions.git
+	fetch = +refs/heads/*:refs/remotes/upstream/*

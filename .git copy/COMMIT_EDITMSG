@@ -1,0 +1,7 @@
+Fix website issues and remove contact form
+
+- Fixed CSS inline styles by moving to external CSS file
+- Added rel='noopener' to external links for security
+- Removed contact form and related JavaScript/CSS
+- Improved browser compatibility with Safari prefixes
+- Cleaned up code structure and improved maintainability
